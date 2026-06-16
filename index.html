@@ -75,7 +75,7 @@
 <main class="wrap">
 
   <section class="tldr">
-    <b>TL;DR —</b> The outbound machine works: 5% cold reply rate and a <b>37% reply rate on the strategy doc</b>. But only <b>14 of 93 doc-repliers book a call, and 0 have closed.</b> The cause isn't our copy or PDF — it's <b>who we target.</b> Of 48 companies researched, <b>44 cannot afford a $1,500–3,450/mo retainer</b> (pre-revenue indie Product Hunt founders, several are competitors). The 37% reply rate is flattered tinkerers, not buyers. <b>Fix: point the same machine at companies that can pay, lead with the paid trial, and add a curiosity gap + social proof so the call is worth booking.</b>
+    <b>TL;DR —</b> The Product Hunt campaign performs well: a <b>~9.8% reply rate, 71% of replies positive</b> (Instantly dashboard), <b>14 calls booked and 1 closed</b> (Jazib / SmileViz). The machine and this audience do produce buyers. Two opportunities: (1) tighten the <b>doc → call → close</b> conversion with stronger proof, a curiosity gap, and the paid trial as the first step; (2) the audience skews early-stage, so <b>add a properly-executed funded/revenue tier</b> — our one funded campaign flopped on <i>execution</i> (deliverability + single-touch + dirty list), not because funded is the wrong audience. Note: several leads first read as "competitors" (Docket, Avina, Pluvus) are in fact live prospects who lack cold-email skill in-house.
   </section>
 
   <section>
@@ -96,41 +96,44 @@
 
   <section id="funnel">
     <h2><span class="num">1.</span> The funnel (hard numbers)</h2>
+    <p class="muted">Figures below are for the <b>Product Hunt SaaS campaign</b> — our real engine. The separate Funded SaaS campaign is analysed in §7; it is excluded here because its execution (not its audience) broke. Headline rates are from the Instantly dashboard.</p>
     <div class="kpis">
-      <div class="kpi"><div class="v">8,078</div><div class="l">Contacted</div></div>
-      <div class="kpi good"><div class="v">37%</div><div class="l">Reply rate on the doc</div></div>
+      <div class="kpi good"><div class="v">9.77%</div><div class="l">Reply rate</div></div>
+      <div class="kpi good"><div class="v">71%</div><div class="l">Of replies positive</div></div>
       <div class="kpi warn"><div class="v">14</div><div class="l">Calls booked</div></div>
-      <div class="kpi bad"><div class="v">0</div><div class="l">Deals closed</div></div>
+      <div class="kpi"><div class="v">1</div><div class="l">Closed (Jazib / SmileViz)</div></div>
     </div>
     <table>
       <tr><th>Stage</th><th>Count</th><th>Rate</th></tr>
-      <tr><td>Contacted</td><td>8,078</td><td>—</td></tr>
-      <tr><td>Ever replied</td><td>404</td><td>5.0% of contacted</td></tr>
+      <tr><td>Leads (PH campaign)</td><td>~4,600</td><td>—</td></tr>
+      <tr><td>Replied</td><td>~400</td><td><b>9.77% reply rate</b></td></tr>
+      <tr><td>Positive replies</td><td>—</td><td><b>71% of replies</b></td></tr>
       <tr><td>Strategy doc sent</td><td>249</td><td>—</td></tr>
       <tr><td><b>Replied to the doc</b></td><td><b>93</b></td><td><b>37.3% of docs</b></td></tr>
       <tr><td><b>Booked a call</b></td><td><b>14</b></td><td>5.6% of docs</td></tr>
-      <tr><td><b>Closed (paying clients)</b></td><td><b>0</b></td><td><b>0%</b></td></tr>
+      <tr><td><b>Closed (paying client)</b></td><td><b>1</b></td><td>Jazib / SmileViz (PH founder)</td></tr>
     </table>
-    <div class="callout bad"><b>Where it leaks:</b> (1) 93 doc-repliers → only 14 calls = 79 interested people didn't book. (2) 14 calls → 0 clients. The top of the funnel is healthy; the <b>bottom</b> is the problem.</div>
+    <div class="callout good"><b>This is a working funnel.</b> A 9.77% reply rate with 71% positive is strong for cold outbound, and it has produced 14 booked calls and a closed deal. The audience does contain buyers.</div>
+    <div class="callout warn"><b>Where to improve:</b> (1) <b>doc → call</b> — 93 doc-repliers but 14 calls; many interested people don't book. (2) <b>call → close</b> — long cycle / low close rate, partly because the PH audience skews early-stage. Both are fixable (proof, curiosity gap, paid-trial on-ramp, speed) — see §9. Plus: add a higher-budget funded tier, run correctly (§7–8).</div>
   </section>
 
   <section id="root">
-    <h2><span class="num">2.</span> Root cause: ICP / offer mismatch</h2>
-    <p>We firmographically profiled 48 companies across bookers, stallers, and lost leads. <b>~44 of 48 rated LOW buyer-readiness for a $1,500–3,450/mo retainer. Zero rated HIGH.</b> The audience — Product Hunt / indie-launch founders — is structurally wrong for a premium agency offer:</p>
+    <h2><span class="num">2.</span> What the funnel really tells us (an early-stage skew, not a dead end)</h2>
+    <p>The PH audience <b>does</b> produce buyers (1 closed, 14 booked, 71% positive replies). The honest constraint is that it <b>skews early-stage</b>, which lengthens the cycle, lowers the close rate, and shrinks deal size — not that the audience "can't buy." We firmographically profiled 48 engaged companies; most are pre-revenue or early, but a meaningful minority are real, winnable buyers.</p>
     <ul>
-      <li><b>Pre-revenue / sub-$10K MRR.</b> Mostly solo or 1–3 person teams, weeks-to-months old, free or $10–49/mo products. $1,500/mo is often more than their entire monthly revenue.</li>
-      <li><b>Many ARE the competition.</b> A large share build outbound/GTM/sales tooling themselves (Avina, Docket, Pluvus, Enumsol, InstantBook). They reply out of peer curiosity, never to buy.</li>
-      <li><b>Even the bookers can't pay.</b> The 14 who booked are pre-revenue/seed micro-startups or competitors. A free 15-min chat is also flattering and low-commitment — same reason they replied. Then they can't pay → 0 closed.</li>
+      <li><b>Many are early-stage.</b> A large share are solo or 1–3 person teams, weeks-to-months old, free or $10–49/mo products. For them $1,500/mo is a stretch, so the cycle is slow and deal size small. This is the main drag on close rate.</li>
+      <li><b>"Competitors" was wrong — these are under-skilled prospects.</b> Docket, Avina, and Pluvus don't sell cold email as a service; they lack the skill in-house. We've met all three: Docket ran cold email poorly, Avina bought our Instantly VIP services, Pluvus is still evaluating our offer. These are <b>genuine opportunities</b>, not peer tire-kickers.</li>
+      <li><b>Buyers exist in this pool.</b> Jazib (SmileViz), a Product Hunt founder, closed. The audience converts — just at a lower rate than a budget-rich audience would, which is exactly why a funded tier should be <i>added</i> alongside it, not instead of it.</li>
     </ul>
-    <div class="callout warn"><b>The 37% reply rate is a vanity metric.</b> Indie founders love free strategy about their own product during launch week. High engagement has been masking a dead-end audience.</div>
-    <h3>Evidence sample (who actually engaged)</h3>
+    <div class="callout good"><b>The 37% doc-reply rate is real engagement, not vanity.</b> The lever is converting more of it into calls and closes (§9), and adding a higher-budget tier (§7–8) to lift average deal size and close rate.</div>
+    <h3>Engaged companies (illustrative)</h3>
     <table>
-      <tr><th>Group</th><th>Examples</th><th>Typical stage / MRR</th><th>Can pay?</th></tr>
-      <tr><td>Booked (14)</td><td>Veevo Health, Uniphy, GreenFi, Pluvus, SmileViz, DailyPlay, Avina, Docket</td><td>Pre-revenue–seed; mostly sub-$10K MRR (a few funded competitors)</td><td><span class="pill low">Mostly no</span></td></tr>
-      <tr><td>Replied, no booking (93)</td><td>CalcFi, DevUtilityLab, Vexlio, TimeBinder, CoachSet, Ginja</td><td>Pre-revenue–sub-$10K MRR, solo/indie</td><td><span class="pill low">No</span></td></tr>
-      <tr><td>Lost / DQ (40)</td><td>Excel Calculators, Free GST Generator, Chatbot Cost Calculator</td><td>Hobby / micro-tools, $0–low MRR</td><td><span class="pill low">No</span></td></tr>
+      <tr><th>Group</th><th>Examples</th><th>Typical stage</th><th>Budget profile</th></tr>
+      <tr><td>Booked / closed</td><td>SmileViz (closed), Veevo Health, GreenFi, Docket, Avina, Pluvus, DailyPlay</td><td>Pre-revenue–seed; a few funded; 3 met in person</td><td><span class="pill med">Mixed — real prospects present</span></td></tr>
+      <tr><td>Replied, no booking</td><td>CalcFi, DevUtilityLab, Vexlio, TimeBinder, CoachSet, Ginja</td><td>Mostly pre-revenue / sub-$10K MRR, solo/indie</td><td><span class="pill low">Mostly thin</span></td></tr>
+      <tr><td>Lost / DQ</td><td>Excel Calculators, Free GST Generator, Chatbot Cost Calculator</td><td>Hobby / micro-tools, $0–low MRR</td><td><span class="pill low">None</span></td></tr>
     </table>
-    <p class="muted">Only ~4 of 48 had real budget signals: OrderIT/Prosessed (~$5–30K MRR, 15 staff), InstantBook ($5–20K MRR), OptionX (~$50–200K MRR), Taxami (500+ paying customers).</p>
+    <p class="muted">Higher-budget signals seen in the pool: OrderIT/Prosessed (~$5–30K MRR, 15 staff), InstantBook ($5–20K MRR), OptionX (~$50–200K MRR), Taxami (500+ paying customers) — plus the three under-skilled prospects above.</p>
   </section>
 
   <section id="who">
@@ -148,11 +151,11 @@
     <ul>
       <li><b>The doc gives everything away.</b> It's a complete implementation brief — every segment, sourcing method, CTA copy, all experiments with rationale and phase order. A founder can hand it to a VA and execute. The call is redundant. <span class="muted">(No curiosity gap.)</span></li>
       <li><b>The CTA serves us, not them.</b> "A call to determine which experiments fit" + "should I send my Calendly link?" asks the lead to help <i>us</i> qualify <i>them</i>, then asks permission before even sharing the link.</li>
-      <li><b>Zero social proof</b> anywhere in the reply or the 7-step follow-up drip.</li>
+      <li><b>Social proof is thin, not absent.</b> The follow-up drip already carries one industry-matched proof one-liner (F2 — e.g. SaaS → "55% positive reply rate, ~$942k pipeline" + a results/client-videos link). But the lead-magnet <i>reply</i> itself has none, and there's only that single proof point across all 8 touches. <b>Add a proof line to the reply, and a second proof point later in the drip.</b></li>
       <li><b>The drip turns needy.</b> The last three follow-ups are guilt-style breakups ("this took a real amount of time… I don't say that to make you feel bad").</li>
       <li><b>No micro-commitment.</b> The only option offered is "book a call" — no smaller yes.</li>
     </ul>
-    <div class="callout warn"><b>Persuasion gaps (Cialdini):</b> present = reciprocity, authority, liking. <b>Missing = social proof, scarcity, commitment, unity.</b></div>
+    <div class="callout warn"><b>Persuasion gaps (Cialdini):</b> present = reciprocity, authority, liking, <i>some</i> social proof (F2). Thin or absent = <b>scarcity, commitment (a micro-yes), unity, and proof in the reply + a second touch.</b></div>
   </section>
 
   <section id="pov">
@@ -186,12 +189,12 @@
       <li><b>Channels:</b> email + LinkedIn + phone + SMS; 3,000+ intent signals.</li>
     </ul>
 
-    <div class="callout bad"><b>The single biggest contrast:</b> the pros give away a <i>sample</i> or a <i>calculator</i> and keep the real strategy inside the paid engagement. We give away the <i>entire strategy playbook for free</i> — to people who can't pay. We've inverted the model.</div>
+    <div class="callout bad"><b>The single biggest contrast:</b> the pros give away a <i>sample</i> or a <i>calculator</i> and keep the real strategy inside the paid engagement. We give away the <i>entire strategy playbook for free</i> — which removes much of the reason to book a call. The doc should prove competence and tease; the playbook should be gated.</div>
 
     <h3>What Bleed AI should copy</h3>
     <table>
       <tr><th>What top agencies do</th><th>What Bleed AI should copy</th></tr>
-      <tr><td>Ruthless, budget-qualified ICP (mid-market B2B tech; Martal requires ~90-day runway)</td><td>Stop optimizing reply rate on pre-revenue PH founders. Qualify <i>in</i> only companies with budget + pain.</td></tr>
+      <tr><td>Ruthless, budget-qualified ICP (mid-market B2B tech; Martal requires ~90-day runway)</td><td>Keep PH (it converts) but add a budget-qualified tier so we're not relying on pre-revenue founders alone for revenue.</td></tr>
       <tr><td>Mandatory paid pilot before retainer (Martal)</td><td>Lead with the existing <b>paid trial ($580/$1,100)</b> as the first yes; the call sells the trial, not the retainer.</td></tr>
       <tr><td>Free teaser, gated strategy (Belkins audit is inside the paid engagement; Martal gives a lead <i>sample</i>)</td><td>Gate the doc: show the segment landscape + scores (proof of competence); move the experiment rationale, "what to run first," and A/B copy behind the call.</td></tr>
       <tr><td>Productized deliverables stated as numbers (Martal: 20–30 qualified leads/mo)</td><td>Frame the offer as concrete outcomes/numbers, not "experiments."</td></tr>
@@ -238,7 +241,7 @@
       <li><b>Stage:</b> seed → Series B B2B SaaS that <b>raised in the last 3–9 months</b> (fresh budget, GTM is top of mind).</li>
       <li><b>Size:</b> ~11–200 employees (budget + pipeline pain, but not yet a full in-house SDR bench).</li>
       <li><b>Active signal (pick at least one):</b> hiring SDR / AE / BDR / Head of Growth / Demand Gen in the last 30–60 days; recent funding round; a new VP Sales / CMO hire.</li>
-      <li><b>Hard-exclude:</b> pre-revenue, agencies, and anyone whose product IS outbound / GTM / sales tooling (they're competitors, not buyers).</li>
+      <li><b>Hard-exclude:</b> pre-revenue, and companies that <b>sell cold email / lead-gen as a service</b> (true competitors). Note: GTM or sales-tooling companies that don't run cold email in-house are valid prospects (e.g. Docket, Avina, Pluvus) — they lack the skill and need us.</li>
     </ul>
 
     <h3>C. Message-market fit — the right hook for funded founders</h3>
@@ -268,10 +271,10 @@
     <h2><span class="num">9.</span> Action plan (within existing pricing — no price changes)</h2>
     <table>
       <tr><th>#</th><th>Action</th><th>Lever</th><th>Effort</th><th>Impact</th></tr>
-      <tr><td>1</td><td><b>Repoint targeting</b> at funded seed/Series A B2B SaaS (recent raise + hiring SDR/AE/Head of Growth) and revenue SMBs / B2B service firms. Hard-exclude pre-revenue, free tools, calculators, solo indie hackers, and outbound/GTM tools.</td><td>Fixes the root cause (~80% of the problem)</td><td>Medium</td><td class="impact-high">Highest</td></tr>
+      <tr><td>1</td><td><b>Add a funded/revenue tier</b> alongside PH: funded seed/Series A B2B SaaS (recent raise + hiring SDR/AE/Head of Growth) and revenue SMBs / B2B service firms. Exclude pre-revenue, free tools, calculators, and cold-email/lead-gen agencies (true competitors).</td><td>Lifts deal size + close rate</td><td>Medium</td><td class="impact-high">Highest</td></tr>
       <tr><td>2</td><td><b>Lead with the paid trial</b> ($580/$1,100) as the on-ramp; the call sells the trial, not the retainer.</td><td>Value ladder; smaller first yes</td><td>Low</td><td class="impact-high">High</td></tr>
       <tr><td>3</td><td><b>Gate the doc</b> + value-frame the CTA ("in 15 min you'll leave with X, Y, Z — not in the doc").</td><td>Restores the curiosity gap</td><td>Medium</td><td class="impact-high">High</td></tr>
-      <tr><td>4</td><td><b>Add social proof</b> (one named comparable result) to the reply + doc; add a <b>micro-commitment</b> under the CTA.</td><td>Social proof + commitment</td><td>Low</td><td class="impact-med">Med-High</td></tr>
+      <tr><td>4</td><td><b>Strengthen social proof:</b> the drip's F2 already carries one proof line — add a proof line to the <i>reply</i> too, and a <b>second</b> proof point later in the drip; add a <b>micro-commitment</b> under the CTA.</td><td>Social proof + commitment</td><td>Low</td><td class="impact-med">Med-High</td></tr>
       <tr><td>5</td><td><b>Kill the guilt follow-ups;</b> move the strongest tease (dropped segments) to follow-up #1; add real scarcity (cohort/capacity) only if true.</td><td>Confidence beats neediness</td><td>Low</td><td class="impact-med">Medium</td></tr>
       <tr><td>6</td><td><b>Speed-to-lead:</b> reply within minutes-to-hours, especially in launch week.</td><td>Interest decays fast</td><td>Low</td><td class="impact-med">Medium</td></tr>
       <tr><td>7</td><td><b>Instrument call outcomes</b> (attendance, outcome, objection) so we can diagnose call→close.</td><td>We have no outcome data today</td><td>Low</td><td class="impact-med">Enables all</td></tr>
@@ -288,7 +291,7 @@
 
   <section id="bottom">
     <h2><span class="num">10.</span> Bottom line</h2>
-    <div class="callout good">The machine generates replies and even calls. We've been pointing it at an audience that structurally cannot buy. <b>Repoint outbound at funded/revenue companies, lead with the paid trial, and add a curiosity gap + social proof + a micro-commitment.</b> That is how we get paying clients fast.</div>
+    <div class="callout good">The PH funnel already works — 9.77% reply, 71% positive, 14 booked, 1 closed. The play isn't to abandon it; it's to <b>convert more doc-repliers into calls and closes</b> (gate the doc, proof in the reply, paid-trial on-ramp, speed) and <b>add a properly-executed funded/revenue tier</b> for bigger, faster deals. That is how we scale paying clients.</div>
   </section>
 
   <p class="footnote">Methodology: funnel pulled from Instantly across 3 monitored campaigns (8,078 leads); 48 companies firmographically researched via web (sites, LinkedIn, Crunchbase, Product Hunt); reply / strategy-doc / follow-up assets audited from the prospect's perspective; agency benchmarks from public sources and third-party reviews of Belkins and Martal Group. Revenue/stage figures are best-effort estimates where private. This document is updated as fixes are tested. — Last updated 16 Jun 2026.</p>
